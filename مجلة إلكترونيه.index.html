@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الحوادث الأمنية | مجلة الأمن السيبراني</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="topbar">
+    <div class="logo">🛡️ CYBER MAGAZINE</div>
+    <div class="header-links">
+        <a href="#magazine">المجلة</a>
+        <a href="#about">عن المجلة</a>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <span class="edition">العدد الأول | 2026</span>
+        <h1>الحوادث الأمنية</h1>
+        <h2>عندما تُختبر حصون الأمن السيبراني!</h2>
+        <p>
+            رحلة داخل عالم الأمن السيبراني لاكتشاف التهديدات الرقمية
+            وفهم كيفية حماية البيانات والأنظمة.
+        </p>
+        <a href="#magazine" class="start-btn">اقرأ المجلة الآن ←</a>
+    </div>
+    <div class="shield">🛡️</div>
+</section>
+
+<main id="magazine" class="magazine-section">
+
+    <div class="section-heading">
+        <span>CYBER SECURITY</span>
+        <h2>مجلة الحوادث الأمنية</h2>
+        <p>استخدم الأسهم لتقليب صفحات المجلة</p>
+    </div>
+
+    <div class="search-box">
+        <input type="text" id="searchInput"
+               placeholder="ابحث عن معلومة داخل المجلة...">
+        <button onclick="searchMagazine()">بحث 🔍</button>
+    </div>
+
+    <div class="book">
+
+        <div class="page" id="page">
+
+            <!-- الصفحة الأولى -->
+            <article class="mag-page cover-page">
+                <div class="cover-decoration">01 / 06</div>
+                <span class="tag">SPECIAL EDITION</span>
+                <div class="cover-icon">🔐</div>
+                <h1>الحوادث الأمنية</h1>
+                <h2>عندما تُختبر حصون الأمن السيبراني!</h2>
+                <p>
+                    كيف تحدث الحوادث الأمنية؟ وما تأثيرها على
+                    سرية البيانات وسلامتها وتوافرها؟
+                </p>
+                <div class="cover-footer">
+                    مجلة التوعية بالأمن السيبراني
+                </div>
+            </article>
+
+            <!-- الصفحة الثانية -->
+            <article class="mag-page">
+                <span class="page-number">02</span>
+                <span class="tag">01 | المقدمة</span>
+                <h1>عالم رقمي مليء بالتحديات</h1>
+                <div class="article-image blue-image">🌐</div>
+                <p>
+                    في عالمنا الرقمي المتسارع، تعتمد المؤسسات
+                    والأفراد على الأنظمة والبيانات في تفاصيل الحياة.
+                    ورغم استخدام تقنيات الحماية المتقدمة ومفهوم
+                    الدفاع في العمق، يظل احتمال وقوع اختراق أو خلل قائمًا.
+                </p>
+                <div class="info-box">
+                    <h3>ما المقصود بالحادث الأمني؟</h3>
+                    <p>
+                        هو حدث أو نشاط غير متوقع يسبب ضررًا للبيانات
+                        أو الأنظمة أو الشبكات، أو يهدد السرية والسلامة والتوافر.
+                    </p>
+                </div>
+                <h3>هل كل توقف للنظام حادث أمني؟</h3>
+                <p>
+                    لا! فالصيانة الدورية المخطط لها عملية طبيعية،
+                    أما التوقف الناتج عن هجوم أو اختراق غير مصرح به
+                    فيُعد حادثًا أمنيًا يستوجب الاستجابة.
+                </p>
+            </article>
+
+            <!-- الصفحة الثالثة -->
+            <article class="mag-page">
+                <span class="page-number">03</span>
+                <span class="tag">02 | النوع الأول</span>
+                <h1>تسرب المعلومات</h1>
+                <div class="article-image red-image">📂</div>
+                <h2>Information Leak</h2>
+                <p>
+                    هو وصول أشخاص غير مصرح لهم إلى بيانات شخصية
+.أو سرية، أو خروج هذه البيانات إلى جهات خارجية
+                </p>
+                <div class="impact">
+                    <span>الركن المتأثر</span>
+                    <strong>السرية Confidentiality</strong>
+                </div>
+                <h3>أمثلة واقعية:</h3>
+                <ul>
+                    <li>تسريب قاعدة بيانات تحتوي على كلمات المرور.</li>
+                    <li>نشر بيانات العملاء السرية دون إذن.</li>
+                    <li>نقل موظف ملفات المؤسسة إلى جهة منافسة بشكل غير قانوني.</li>
+                </ul>
+                <div class="warning">
+                    ⚠️ حماية البيانات تعني منع وصول غير المصرح لهم إليها.
+                </div>
+            </article>
+
+            <!-- الصفحة الرابعة -->
+            <article class="mag-page">
+                <span class="page-number">04</span>
+                <span class="tag">03 | النوع الثاني</span>
+                <h1>التلاعب بالبيانات</h1>
+                <div class="article-image orange-image">📝</div>
+                <h2>Data Tampering</h2>
+                <p>
+                    هو تعديل البيانات أو تغييرها أو إتلافها
+                    دون الحصول على تصريح من أصحابها.
+                </p>
+                <div class="impact orange-impact">
+                    <span>الركن المتأثر</span>
+                    <strong>السلامة والتكامل Integrity</strong>
+                </div>
+                <h3>أمثلة واقعية:</h3>
+                <ul>
+                    <li>تغيير الدرجات أو السجلات داخل قاعدة البيانات.</li>
+                    <li>التلاعب بالمعلومات المالية.</li>
+                    <li>برمجيات الفدية التي تمنع الوصول إلى الملفات عن طريق تشفيرها.</li>
+                </ul>
+                <div class="warning">
+                    ⚠️ سلامة البيانات تعني بقاء المعلومات صحيحة ودقيقة.
+                </div>
+            </article>
+
+            <!-- الصفحة الخامسة -->
+            <article class="mag-page">
+                <span class="page-number">05</span>
+                <span class="tag">04 | النوع الثالث</span>
+                <h1>انقطاع الخدمة</h1>
+                <div class="article-image purple-image">🖥️</div>
+                <h2>Service Outage / Disruption</h2>
+                <p>
+                    هو توقف الأنظمة والخدمات عن العمل،
+                    مما يجعلها غير متاحة للمستخدمين المصرح لهم.
+                </p>
+                <div class="impact purple-impact">
+                    <span>الركن المتأثر</span>
+                    <strong>التوافر Availability</strong>
+                </div>
+                <h3>أمثلة واقعية:</h3>
+                <ul>
+                    <li>تعطل موقع إلكتروني بسبب هجوم إلكتروني.</li>
+                    <li>توقف خادم بنك عن تقديم الخدمات.</li>
+                    <li>عدم قدرة المستخدمين على الوصول إلى النظام.</li>
+                </ul>
+                <div class="warning">
+                    ⚠️ التوافر يعني إمكانية الوصول إلى الخدمات عند الحاجة.
+                </div>
+            </article>
+
+            <!-- الصفحة السادسة -->
+            <article class="mag-page">
+                <span class="page-number">06</s...
+<span class="tag">05 | الاستجابة للحوادث</span>
+                <h1>ماذا بعد وقوع الحادث؟</h1>
+                <div class="article-image green-image">🛡️</div>
+                <p>
+<section class="network-section" dir="rtl">
+    <h2>🦠 كيف تنتشر العدوى الرقمية داخل الشبكة المدرسية؟</h2>
+    <p>مخطط توضيحي يبين انتقال العدوى واكتشافها وعزل الجهاز المصاب.</p>
+
+    <div class="network-map">
+
+        <div class="network-server">
+            🖥️ خادم الشبكة المدرسية
+        </div>
+
+        <div class="network-lines">⬇️</div>
+
+        <div class="devices">
+
+            <div class="device infected">
+                <span>💻</span>
+                <strong>الجهاز المصاب</strong>
+                <small>تم اكتشاف تهديد أمني</small>
+            </div>
+
+            <div class="device">
+                <span>💻</span>
+                <strong>جهاز الطالب 1</strong>
+                <small>جهاز على الشبكة</small>
+            </div>
+
+            <div class="device">
+                <span>💻</span>
+                <strong>جهاز الطالب 2</strong>
+                <small>جهاز على الشبكة</small>
+            </div>
+
+            <div class="device">
+                <span>🖥️</span>
+                <strong>جهاز المعلم</strong>
+                <small>جهاز على الشبكة</small>
+            </div>
+
+        </div>
+
+        <div class="alert-box">
+            ⚠️ اكتشاف نشاط غير طبيعي في الشبكة
+        </div>
+
+        <div class="isolation">
+            🔒 عزل الجهاز المصاب بواسطة مسؤول الشبكة
+        </div>
+
+        <div class="safe-box">
+            ✅ فحص الأجهزة واستعادة التشغيل الآمن
+        </div>
+
+    </div>
+</section>
+                    تبدأ المؤسسة في تنفيذ خطة الاستجابة للحوادث
+                    لاستعادة الأنظمة وتقليل الأضرار ومنع تكرار المشكلة.
+                </p>
+
+                <div class="steps">
+                    <div><b>1</b><span>التحضير</span></div>
+                    <div><b>2</b><span>الاكتشاف والتحليل</span></div>
+                    <div><b>3</b><span>الاحتواء</span></div>
+                    <div><b>4</b><span>إزالة التهديد</span></div>
+                    <div><b>5</b><span>الاستعادة</span></div>
+                    <div><b>6</b><span>الدروس المستفادة</span></div>
+                </div>
+
+                <div class="info-box">
+                    <h3>الخلاصة</h3>
+                    <p>
+                        فهم أنواع الحوادث الأمنية هو الخطوة الأولى
+                        لبناء بيئة رقمية أكثر أمانًا وحماية المعلومات.
+                    </p>
+                </div>
+                <h2 class="end-title">كن واعيًا.. كن آمنًا!</h2>
+            </article>
+
+        </div>
+    </div>
+
+    <div class="controls">
+        <button id="prevBtn" onclick="changePage(-1)">→ السابقة</button>
+        <span id="pageIndicator">1 / 6</span>
+        <button id="nextBtn" onclick="changePage(1)">التالية ←</button>
+    </div>
+
+    <div class="dots" id="dots"></div>
+
+</main>
+
+<section class="about" id="about">
+    <h2>عن هذه المجلة</h2>
+    <p>
+        مجلة تعليمية تهدف إلى نشر الوعي بالأمن السيبراني،
+        والتعريف بالحوادث الأمنية وطرق الاستجابة لها.
+    </p>
+    <p class="copyright">© 2026 Cyber Security Magazine</p>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
